@@ -1,0 +1,2872 @@
+[
+    {
+        "id": "aatrox",
+        "name": "Aatrox",
+        "title": "Darkin Kılıcı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Aatrox.png",
+        "tags": [
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ahri",
+        "name": "Ahri",
+        "title": "Dokuz Kuyruklu Tilki",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ahri.png",
+        "tags": [
+            "Büyücü",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "akali",
+        "name": "Akali",
+        "title": "Efendisiz Suikastçı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Akali.png",
+        "tags": [
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "akshan",
+        "name": "Akshan",
+        "title": "Efendisiz Muhafız",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Akshan.png",
+        "tags": [
+            "Nişancı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "alistar",
+        "name": "Alistar",
+        "title": "Minotor",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Alistar.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "amumu",
+        "name": "Amumu",
+        "title": "Hüzünlü Mumya",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Amumu.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "anivia",
+        "name": "Anivia",
+        "title": "Buz Ankası",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Anivia.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "annie",
+        "name": "Annie",
+        "title": "Şeytan Çekici",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Annie.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "aphelios",
+        "name": "Aphelios",
+        "title": "İtikatın Silahı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Aphelios.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ashe",
+        "name": "Ashe",
+        "title": "Ayaz Okçu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ashe.png",
+        "tags": [
+            "Nişancı",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "aurelionsol",
+        "name": "Aurelion Sol",
+        "title": "Yıldızların Hâkimi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/AurelionSol.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "azir",
+        "name": "Azir",
+        "title": "Kumların İmparatoru",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Azir.png",
+        "tags": [
+            "Büyücü",
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "bard",
+        "name": "Bard",
+        "title": "Kozmik Koruyucu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Bard.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "belveth",
+        "name": "Bel'Veth",
+        "title": "Hiçlik'in İmparatoriçesi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Belveth.png",
+        "tags": [
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "blitzcrank",
+        "name": "Blitzcrank",
+        "title": "Büyük Buharlı Golem",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Blitzcrank.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "brand",
+        "name": "Brand",
+        "title": "İntikam Ateşi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Brand.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "braum",
+        "name": "Braum",
+        "title": "Freljord'un Yüreği",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Braum.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "briar",
+        "name": "Briar",
+        "title": "Bastırılmış Açlık",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Briar.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "caitlyn",
+        "name": "Caitlyn",
+        "title": "Piltover Şerifi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Caitlyn.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "camille",
+        "name": "Camille",
+        "title": "Çelik Gölge",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Camille.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "cassiopeia",
+        "name": "Cassiopeia",
+        "title": "Yılanın Şefkati",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Cassiopeia.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "chogath",
+        "name": "Cho'Gath",
+        "title": "Hiçlik'in Dehşeti",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Chogath.png",
+        "tags": [
+            "Tank",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "corki",
+        "name": "Corki",
+        "title": "Gözüpek Bombacı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Corki.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "darius",
+        "name": "Darius",
+        "title": "Noxus'un Eli",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Darius.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yenilmez",
+            "Zafer",
+            "Efsane: Çeviklik",
+            "Son Direniş",
+            "Kemik Zırh",
+            "Sarsılmaz"
+        ],
+        "coreItems": [
+            "Üçlü Kuvvet",
+            "Ölü Adamın Zırhı",
+            "Sterak'ın Güvencesi",
+            "Çelik Kaplamalı Çizme",
+            "Gargoyl Taşzırhı"
+        ],
+        "tips": "Pasifini (Kanamalar) 5 yüke çıkarmadan ultini kullanma. Q yeteneğinin dış çemberini tutturmak hayatta kalman için kritiktir."
+    },
+    {
+        "id": "diana",
+        "name": "Diana",
+        "title": "Ay'ın Hiddeti",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Diana.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "drmundo",
+        "name": "Dr. Mundo",
+        "title": "Zaun'un Delisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/DrMundo.png",
+        "tags": [
+            "Tank",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "draven",
+        "name": "Draven",
+        "title": "Görkemli Cellat",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Draven.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ekko",
+        "name": "Ekko",
+        "title": "Zamanı Kıran Çocuk",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ekko.png",
+        "tags": [
+            "Suikastçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "elise",
+        "name": "Elise",
+        "title": "Örümcek Kraliçe",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Elise.png",
+        "tags": [
+            "Suikastçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "evelynn",
+        "name": "Evelynn",
+        "title": "Azabın Kucağı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Evelynn.png",
+        "tags": [
+            "Suikastçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ezreal",
+        "name": "Ezreal",
+        "title": "Dahi Kâşif",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ezreal.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "fiddlesticks",
+        "name": "Fiddlesticks",
+        "title": "Kadim Dehşet",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Fiddlesticks.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "fiora",
+        "name": "Fiora",
+        "title": "Büyük Düellocu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Fiora.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "fizz",
+        "name": "Fizz",
+        "title": "Dalgaların Dümencisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Fizz.png",
+        "tags": [
+            "Suikastçı",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "galio",
+        "name": "Galio",
+        "title": "Heybetli Muhafız",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Galio.png",
+        "tags": [
+            "Tank",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "gangplank",
+        "name": "Gangplank",
+        "title": "Okyanus Şeytanı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Gangplank.png",
+        "tags": [
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "garen",
+        "name": "Garen",
+        "title": "Demacia'nın Kudreti",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Garen.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yenilmez",
+            "Zafer",
+            "Efsane: Sıvışma",
+            "Son Direniş",
+            "Kemik Zırh",
+            "Aşırı Büyüme"
+        ],
+        "coreItems": [
+            "Hızkesen",
+            "Ölü Adamın Zırhı",
+            "Doğanın Kudreti",
+            "Çelik Kaplamalı Çizme",
+            "Sterak'ın Güvencesi"
+        ],
+        "tips": "Q yeteneğini yavaşlatma etkilerinden kurtulmak için sakla. Pasifin sayesinde koridorda canını yenileyerek takasa girmeye devam et."
+    },
+    {
+        "id": "gnar",
+        "name": "Gnar",
+        "title": "Kayıp Halka",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Gnar.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "gragas",
+        "name": "Gragas",
+        "title": "Kavgacı Ayyaş",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Gragas.png",
+        "tags": [
+            "Savaşçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "graves",
+        "name": "Graves",
+        "title": "Kanun Kaçağı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Graves.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "gwen",
+        "name": "Gwen",
+        "title": "Kutlu Terzi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Gwen.png",
+        "tags": [
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "hecarim",
+        "name": "Hecarim",
+        "title": "Savaşın Gölgesi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Hecarim.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "heimerdinger",
+        "name": "Heimerdinger",
+        "title": "Saygın Mucit",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Heimerdinger.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "hwei",
+        "name": "Hwei",
+        "title": "Vizyoner",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Hwei.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "illaoi",
+        "name": "Illaoi",
+        "title": "Ruhani Rehber",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Illaoi.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "irelia",
+        "name": "Irelia",
+        "title": "Bıçakların Dansı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Irelia.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ivern",
+        "name": "Ivern",
+        "title": "Doğasever Baba",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ivern.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "janna",
+        "name": "Janna",
+        "title": "Fırtınanın Hiddeti",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Janna.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "jarvaniv",
+        "name": "Jarvan IV",
+        "title": "Demacia'nın Simgesi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/JarvanIV.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "jax",
+        "name": "Jax",
+        "title": "Silah Ustası",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Jax.png",
+        "tags": [
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "jayce",
+        "name": "Jayce",
+        "title": "Yarınların Koruyucusu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Jayce.png",
+        "tags": [
+            "Nişancı",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "jhin",
+        "name": "Jhin",
+        "title": "Virtüöz",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Jhin.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "jinx",
+        "name": "Jinx",
+        "title": "Delifişek",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Jinx.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ksante",
+        "name": "K'Sante",
+        "title": "Nazumah'nın Gururu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/KSante.png",
+        "tags": [
+            "Tank",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kaisa",
+        "name": "Kai'Sa",
+        "title": "Hiçlik'in Kızı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kaisa.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kalista",
+        "name": "Kalista",
+        "title": "İntikam Mızrağı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kalista.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "karma",
+        "name": "Karma",
+        "title": "Bilgelik Ateşi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Karma.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "karthus",
+        "name": "Karthus",
+        "title": "Ölümşakıyan",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Karthus.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kassadin",
+        "name": "Kassadin",
+        "title": "Hiçlik Gezgini",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kassadin.png",
+        "tags": [
+            "Suikastçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "katarina",
+        "name": "Katarina",
+        "title": "Sinsi Bıçak",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Katarina.png",
+        "tags": [
+            "Suikastçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kayle",
+        "name": "Kayle",
+        "title": "Adaletin Kılıcı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kayle.png",
+        "tags": [
+            "Büyücü",
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kayn",
+        "name": "Kayn",
+        "title": "Gölge Cellat",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kayn.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yenilmez",
+            "Zafer",
+            "Efsane: Sıvışma",
+            "Son Direniş",
+            "Sihirli Pabuçlar",
+            "Kozmik Sezgi"
+        ],
+        "coreItems": [
+            "Kaniçen",
+            "Kara Balta",
+            "Ölümün Dansı",
+            "İyonya Çizmeleri",
+            "Ruh Gömleği"
+        ],
+        "tips": "Erken oyunda hangi forma (Kırmızı/Mavi) dönüşmek istediğine karar ver ve o menzildeki veya yakın dövüşçü şampiyonlara baskın at."
+    },
+    {
+        "id": "kennen",
+        "name": "Kennen",
+        "title": "Fırtınanın Kalbi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kennen.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "khazix",
+        "name": "Kha'Zix",
+        "title": "Hiçlik Yağmacısı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Khazix.png",
+        "tags": [
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kindred",
+        "name": "Kindred",
+        "title": "Madalyonun İki Yüzü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kindred.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kled",
+        "name": "Kled",
+        "title": "Deli Bozuk Süvari",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Kled.png",
+        "tags": [
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "kogmaw",
+        "name": "Kog'Maw",
+        "title": "Cehennemin Dişleri",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/KogMaw.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "leblanc",
+        "name": "LeBlanc",
+        "title": "Hilekâr",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Leblanc.png",
+        "tags": [
+            "Suikastçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "leesin",
+        "name": "Lee Sin",
+        "title": "Kör Keşiş",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/LeeSin.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "leona",
+        "name": "Leona",
+        "title": "Seher Işığı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Leona.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "lillia",
+        "name": "Lillia",
+        "title": "Narin Gonca",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Lillia.png",
+        "tags": [
+            "Savaşçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "lissandra",
+        "name": "Lissandra",
+        "title": "Buz Cadısı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Lissandra.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "lucian",
+        "name": "Lucian",
+        "title": "İnfazcı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Lucian.png",
+        "tags": [
+            "Nişancı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "lulu",
+        "name": "Lulu",
+        "title": "Peri Sihirbaz",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Lulu.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "lux",
+        "name": "Lux",
+        "title": "Işık Leydisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Lux.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Sihirli Yıldız",
+            "Mana Akışı Yüzüğü",
+            "Yücelik",
+            "Kızartan",
+            "Belden Aşağı",
+            "Ulti Avcısı"
+        ],
+        "coreItems": [
+            "Luden'in Silahı",
+            "Gölgeateş",
+            "Zhonya'nın Kumsaati",
+            "Sihirbaz Pabuçları",
+            "Rabadon'un Şapkası"
+        ],
+        "tips": "Q yeteneğin 2 hedefe çarpabilir, minyonun arkasında duran rakibi şaşırt. Yetenek isabet ettirdikten sonra pasifini düz vuruşla patlatmayı unutma."
+    },
+    {
+        "id": "malphite",
+        "name": "Malphite",
+        "title": "Yektaş'tan Kopan Parça",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Malphite.png",
+        "tags": [
+            "Tank",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "malzahar",
+        "name": "Malzahar",
+        "title": "Hiçlik'in Habercisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Malzahar.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "maokai",
+        "name": "Maokai",
+        "title": "Çarpık Treant",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Maokai.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "masteryi",
+        "name": "Master Yi",
+        "title": "Wuju Üstadı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/MasterYi.png",
+        "tags": [
+            "Suikastçı",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "milio",
+        "name": "Milio",
+        "title": "Alevin Şefkati",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Milio.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "missfortune",
+        "name": "Miss Fortune",
+        "title": "Ödül Avcısı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/MissFortune.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "mordekaiser",
+        "name": "Mordekaiser",
+        "title": "Demir Hortlak",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Mordekaiser.png",
+        "tags": [
+            "Savaşçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "morgana",
+        "name": "Morgana",
+        "title": "Istırabın Kanatları",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Morgana.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "naafiri",
+        "name": "Naafiri",
+        "title": "Yüz Çeneli Tazı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Naafiri.png",
+        "tags": [
+            "Suikastçı",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "nami",
+        "name": "Nami",
+        "title": "Dalga Çağıran",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Nami.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "nasus",
+        "name": "Nasus",
+        "title": "Kumların Efendisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Nasus.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "nautilus",
+        "name": "Nautilus",
+        "title": "Derinliklerin Devi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Nautilus.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "neeko",
+        "name": "Neeko",
+        "title": "Meraklı Bukalemun",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Neeko.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "nidalee",
+        "name": "Nidalee",
+        "title": "Yabani Avcı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Nidalee.png",
+        "tags": [
+            "Suikastçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "nilah",
+        "name": "Nilah",
+        "title": "Dizginsiz Mutluluk",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Nilah.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "nocturne",
+        "name": "Nocturne",
+        "title": "Ebedi Kâbus",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Nocturne.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "nunu",
+        "name": "Nunu ve Willump",
+        "title": "Ayrılmaz İkili",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Nunu.png",
+        "tags": [
+            "Tank",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "olaf",
+        "name": "Olaf",
+        "title": "Başıbozuk",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Olaf.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "orianna",
+        "name": "Orianna",
+        "title": "Mekanik Kız",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Orianna.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ornn",
+        "name": "Ornn",
+        "title": "Dağın Kalbindeki Ateş",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ornn.png",
+        "tags": [
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "pantheon",
+        "name": "Pantheon",
+        "title": "Eğilmez Mızrak",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Pantheon.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "poppy",
+        "name": "Poppy",
+        "title": "Çekicin Muhafızı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Poppy.png",
+        "tags": [
+            "Tank",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "pyke",
+        "name": "Pyke",
+        "title": "Kanlırıhtım'ın Öcü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Pyke.png",
+        "tags": [
+            "Destek",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "qiyana",
+        "name": "Qiyana",
+        "title": "Elementlerin İmparatoriçesi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Qiyana.png",
+        "tags": [
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "quinn",
+        "name": "Quinn",
+        "title": "Demacia'nın Kanatları ",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Quinn.png",
+        "tags": [
+            "Nişancı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "rakan",
+        "name": "Rakan",
+        "title": "Gönülçelen",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Rakan.png",
+        "tags": [
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "rammus",
+        "name": "Rammus",
+        "title": "Zırhlı Armadillo",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Rammus.png",
+        "tags": [
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "reksai",
+        "name": "Rek'Sai",
+        "title": "Yeraltındaki Dehşet",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/RekSai.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "rell",
+        "name": "Rell",
+        "title": "Demir İrade",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Rell.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "renata",
+        "name": "Renata Glasc",
+        "title": "Kimya Baronesi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Renata.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "renekton",
+        "name": "Renekton",
+        "title": "Kumların Kasabı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Renekton.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "rengar",
+        "name": "Rengar",
+        "title": "Gölge Avcı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Rengar.png",
+        "tags": [
+            "Suikastçı",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "riven",
+        "name": "Riven",
+        "title": "Sürgün",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Riven.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "rumble",
+        "name": "Rumble",
+        "title": "Mekanize Bela",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Rumble.png",
+        "tags": [
+            "Savaşçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ryze",
+        "name": "Ryze",
+        "title": "Rün Büyücüsü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ryze.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "samira",
+        "name": "Samira",
+        "title": "Çöl Gülü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Samira.png",
+        "tags": [
+            "Nişancı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "sejuani",
+        "name": "Sejuani",
+        "title": "Kuzeyin Hiddeti",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Sejuani.png",
+        "tags": [
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "senna",
+        "name": "Senna",
+        "title": "Arındırıcı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Senna.png",
+        "tags": [
+            "Destek",
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "seraphine",
+        "name": "Seraphine",
+        "title": "Yükselen Yıldız",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Seraphine.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "sett",
+        "name": "Sett",
+        "title": "Patron",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Sett.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "shaco",
+        "name": "Shaco",
+        "title": "İblis Soytarı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Shaco.png",
+        "tags": [
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "shen",
+        "name": "Shen",
+        "title": "Alacakaranlığın Gözü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Shen.png",
+        "tags": [
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "shyvana",
+        "name": "Shyvana",
+        "title": "Ejder Kanı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Shyvana.png",
+        "tags": [
+            "Savaşçı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "singed",
+        "name": "Singed",
+        "title": "Deli Kimyager",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Singed.png",
+        "tags": [
+            "Tank",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "sion",
+        "name": "Sion",
+        "title": "Ölü Dev",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Sion.png",
+        "tags": [
+            "Tank",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "sivir",
+        "name": "Sivir",
+        "title": "Savaş Hanımı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Sivir.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "skarner",
+        "name": "Skarner",
+        "title": "Ezeli Hükümdar",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Skarner.png",
+        "tags": [
+            "Tank",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "smolder",
+        "name": "Smolder",
+        "title": "Yavru Alev",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Smolder.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "sona",
+        "name": "Sona",
+        "title": "Müzik Dehası",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Sona.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "soraka",
+        "name": "Soraka",
+        "title": "Yıldız Çocuk",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Soraka.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "swain",
+        "name": "Swain",
+        "title": "Yüce Noxus Generali",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Swain.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "sylas",
+        "name": "Sylas",
+        "title": "İsyanın Zinciri",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Sylas.png",
+        "tags": [
+            "Büyücü",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "syndra",
+        "name": "Syndra",
+        "title": "Gücün Karanlık Yüzü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Syndra.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "tahmkench",
+        "name": "Tahm Kench",
+        "title": "Nehrin Kralı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/TahmKench.png",
+        "tags": [
+            "Tank",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "taliyah",
+        "name": "Taliyah",
+        "title": "Taşların Dokuyucusu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Taliyah.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "talon",
+        "name": "Talon",
+        "title": "Bıçağın Gölgesi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Talon.png",
+        "tags": [
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "taric",
+        "name": "Taric",
+        "title": "Valoran'ın Koruyucusu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Taric.png",
+        "tags": [
+            "Destek",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "teemo",
+        "name": "Teemo",
+        "title": "Çevik İzci",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Teemo.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "thresh",
+        "name": "Thresh",
+        "title": "Zincirli Gardiyan",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Thresh.png",
+        "tags": [
+            "Destek",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Buzul Takviyesi",
+            "Hextech Sıçratıcısı",
+            "Peksimet Teslimatı",
+            "Kozmik Sezgi",
+            "Kemik Zırh",
+            "Sarsılmaz"
+        ],
+        "coreItems": [
+            "Demir Solari'nin Broşu",
+            "Zeke'nin Ahengi",
+            "Şövalyenin Adakları",
+            "Gezgin Çizmesi",
+            "Kurtarıcı Kefaret"
+        ],
+        "tips": "W (Fener) yeteneğini sadece kalkan için değil, ormancını koridora gizlice sokmak veya zor durumdaki nişancını kurtarmak için kullan."
+    },
+    {
+        "id": "tristana",
+        "name": "Tristana",
+        "title": "Yaman Topçu",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Tristana.png",
+        "tags": [
+            "Nişancı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "trundle",
+        "name": "Trundle",
+        "title": "Trol Kralı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Trundle.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "tryndamere",
+        "name": "Tryndamere",
+        "title": "Barbar Kral",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Tryndamere.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "twistedfate",
+        "name": "Twisted Fate",
+        "title": "İskambil Ustası",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/TwistedFate.png",
+        "tags": [
+            "Büyücü",
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "twitch",
+        "name": "Twitch",
+        "title": "Veba Getiren",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Twitch.png",
+        "tags": [
+            "Nişancı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "udyr",
+        "name": "Udyr",
+        "title": "Ruh Gezgini",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Udyr.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "urgot",
+        "name": "Urgot",
+        "title": "Dehşet Makinesi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Urgot.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "varus",
+        "name": "Varus",
+        "title": "İntikam Oku",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Varus.png",
+        "tags": [
+            "Nişancı",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "vayne",
+        "name": "Vayne",
+        "title": "Gece Avcısı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Vayne.png",
+        "tags": [
+            "Nişancı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Ölümcül Tempo",
+            "Zafer",
+            "Efsane: Çeviklik",
+            "Son Darbe",
+            "Kan Tadı",
+            "Hazine Avcısı"
+        ],
+        "coreItems": [
+            "Kraken Katili",
+            "Mahvolmuş Kralın Kılıcı",
+            "Guinsoo'nun Hiddeti",
+            "Savaş Çizmeleri",
+            "Aklın Sonu"
+        ],
+        "tips": "Takım savaşlarında her zaman hedefine Q ile yeniden pozisyon alarak yaklaş, duvar kenarlarında E yeteneğiyle rakiplerini sersemletmeye odaklan."
+    },
+    {
+        "id": "veigar",
+        "name": "Veigar",
+        "title": "Kötülüğün Minik Efendisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Veigar.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "velkoz",
+        "name": "Vel'Koz",
+        "title": "Hiçlik'in Gözü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Velkoz.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "vex",
+        "name": "Vex",
+        "title": "Kasvetperver",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Vex.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "vi",
+        "name": "Vi",
+        "title": "Piltover Fedaisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Vi.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "viego",
+        "name": "Viego",
+        "title": "Mahvolmuş Kral",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Viego.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "viktor",
+        "name": "Viktor",
+        "title": "Makine Elçi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Viktor.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "vladimir",
+        "name": "Vladimir",
+        "title": "Kızıl Ölüm",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Vladimir.png",
+        "tags": [
+            "Büyücü",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "volibear",
+        "name": "Volibear",
+        "title": "Ebedi Fırtına",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Volibear.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "warwick",
+        "name": "Warwick",
+        "title": "Zaun'un Kafes Kaçkını Belası",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Warwick.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "monkeyking",
+        "name": "Wukong",
+        "title": "Maymun Kral",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/MonkeyKing.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "xayah",
+        "name": "Xayah",
+        "title": "Asi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Xayah.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "xerath",
+        "name": "Xerath",
+        "title": "Yüksek Büyücü",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Xerath.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "xinzhao",
+        "name": "Xin Zhao",
+        "title": "Demacia'nın Hizmetkârı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/XinZhao.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "yasuo",
+        "name": "Yasuo",
+        "title": "Günahkâr Kılıç",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Yasuo.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Ölümcül Tempo",
+            "Zafer",
+            "Efsane: Çeviklik",
+            "Son Direniş",
+            "İkinci Şans",
+            "Aşırı Büyüme"
+        ],
+        "coreItems": [
+            "Kraken Katili",
+            "Ebedi Kılıç",
+            "Ölümsüz Kalkanyay",
+            "Savaş Çizmeleri",
+            "Ölümün Dansı"
+        ],
+        "tips": "W (Rüzgar Duvarı) yeteneğini rakibin en kritik yeteneğini engellemek için sakla. Minyonları sadece hasar vermek için değil, kaçmak için de kullan."
+    },
+    {
+        "id": "yone",
+        "name": "Yone",
+        "title": "Unutulmayan Kılıç",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Yone.png",
+        "tags": [
+            "Savaşçı",
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "yorick",
+        "name": "Yorick",
+        "title": "Ruhların Çobanı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Yorick.png",
+        "tags": [
+            "Savaşçı",
+            "Tank"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "yuumi",
+        "name": "Yuumi",
+        "title": "Sihirli Kedi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Yuumi.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "zac",
+        "name": "Zac",
+        "title": "Gizli Silah",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Zac.png",
+        "tags": [
+            "Tank",
+            "Savaşçı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "zed",
+        "name": "Zed",
+        "title": "Gölgelerin Efendisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Zed.png",
+        "tags": [
+            "Suikastçı"
+        ],
+        "recommendedRunes": [
+            "Elektrik Ver",
+            "Ani Darbe",
+            "Gözyuvarı Koleksiyonu",
+            "Mükemmel Avcı",
+            "Yücelik",
+            "Kızartan"
+        ],
+        "coreItems": [
+            "Youmuu'nun Hayaletkılıcı",
+            "Draktharr'ın Gece Kılıcı",
+            "Serylda'nın Garezi",
+            "İyonya Çizmeleri",
+            "Gecenin Kıyısı"
+        ],
+        "tips": "Ulti kullandıktan sonra geri dönmek için gölgeni güvenli bir yere bırak. R'den sonra Q yeteneklerini isabet ettirmek ana hasar kaynağındır."
+    },
+    {
+        "id": "zeri",
+        "name": "Zeri",
+        "title": "Zaun'un Kıvılcımı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Zeri.png",
+        "tags": [
+            "Nişancı"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "ziggs",
+        "name": "Ziggs",
+        "title": "Sihirmayın Uzmanı",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Ziggs.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "zilean",
+        "name": "Zilean",
+        "title": "Zaman Bekçisi",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Zilean.png",
+        "tags": [
+            "Destek",
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "zoe",
+        "name": "Zoe",
+        "title": "Alacakaranlığın Sureti",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Zoe.png",
+        "tags": [
+            "Büyücü"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    },
+    {
+        "id": "zyra",
+        "name": "Zyra",
+        "title": "Dikenli Cazibe",
+        "image": "https://ddragon.leagueoflegends.com/cdn/14.13.1/img/champion/Zyra.png",
+        "tags": [
+            "Büyücü",
+            "Destek"
+        ],
+        "recommendedRunes": [
+            "Yakında eklenecek"
+        ],
+        "coreItems": [
+            "Yakında eklenecek"
+        ],
+        "tips": "Bu şampiyon için detaylı rün, eşya ve ipucu önerileri yakında eklenecek."
+    }
+]

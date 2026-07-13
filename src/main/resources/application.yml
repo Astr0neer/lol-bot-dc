@@ -1,0 +1,14 @@
+spring:
+  main:
+    # Web sunucusuna gerek yok; bot bir gateway istemcisi olarak çalışır.
+    web-application-type: none
+
+bot:
+  token: ${DISCORD_BOT_TOKEN}
+  # Geliştirmede guild-scoped register için doldur; production'da boş bırak (global).
+  guild-id: ${DISCORD_GUILD_ID:}
+
+logging:
+  level:
+    com.vbt.lolbot: INFO
+    net.dv8tion.jda: WARN
